@@ -1,0 +1,21 @@
+{
+  "allowedOrigins": [
+    "https://gtakeyz.web.app",
+    "https://gtakeyz.firebaseapp.com"
+  ],
+  "ports": [47821, 47822, 47823],
+  "pollMs": 3000,
+  "keyDelayMs": 50,
+  "keyHoldMs": 25,
+  "consoleOpenDelayMs": 250,
+  "applyWaitMs": 10000,
+  "settleMs": 500,
+  "autoUpdate": true,
+  "games": {
+    "gta3": { "name": "GTA III",      "processes": ["gta3.exe"],                    "openConsole": false },
+    "vc":   { "name": "Vice City",    "processes": ["gta-vc.exe"],                  "openConsole": false },
+    "sa":   { "name": "San Andreas",  "processes": ["gta_sa.exe"],                  "openConsole": false },
+    "gta5": { "name": "GTA V",        "processes": ["GTA5.exe", "GTA5_Enhanced.exe"], "openConsole": true }
+  },
+  "blockedProcesses": ["BEService.exe", "BEService_x64.exe", "EasyAntiCheat.exe", "EasyAntiCheat_EOS.exe"]
+}

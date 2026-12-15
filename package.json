@@ -1,0 +1,34 @@
+{
+  "name": "gta-cheats-helper",
+  "version": "1.0.0",
+  "description": "Tray app that types GTA cheat codes into a running single-player game when you click Apply on the website.",
+  "main": "main.js",
+  "author": "Abdull-xox",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/server.test.js",
+    "dist": "electron-builder --win"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9",
+    "koffi": "^2.9.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.example.gtacheatshelper",
+    "productName": "GTA Cheats Helper",
+    "artifactName": "GTA-Cheats-Helper-Setup.exe",
+    "files": ["main.js", "src/**", "config.default.json", "package.json"],
+    "asarUnpack": ["**/node_modules/koffi/**"],
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": true, "perMachine": false },
+    "publish": [
+      { "provider": "github", "owner": "Abdull-xox", "repo": "GTA-cheats-helper", "releaseType": "release" }
+    ]
+  }
+}
